@@ -13,4 +13,4 @@ Verifies [authoring/documentation/user-docs](../../../authoring/documentation/us
 
 ## Blocking
 
-All optional; raise as should fix when readers cannot find user documentation or generated output risks overwriting hand-written docs.
+Blocking: violations of enabled *must* rules in [user-docs](../../../authoring/documentation/user-docs.md), especially generated reference that can overwrite hand-written docs or missing entry-point navigation. Classify minor layout suggestions as should fix or optional per [process](../../process.md#classify-each-finding).

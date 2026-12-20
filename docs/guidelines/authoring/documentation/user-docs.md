@@ -16,7 +16,7 @@ Link to user documentation from the [project README](project-readme.md#link-inst
 
 ### Keep user docs separate from developer docs
 
-Do not mix contributor setup, internal module overviews, design docs, or decision records into user-facing sections; keep them with the code ([developer-docs](developer-docs.md#keep-developer-docs-with-the-code)). Mixing audiences buries user answers under internal detail.
+Do not mix contributor setup, internal module overviews, design docs, or decision records into user-facing sections; place them according to [developer-docs](developer-docs.md#keep-developer-docs-with-the-code) and [design-docs](../../planning/design-docs.md). Mixing audiences buries user answers under internal detail.
 
 ### Keep generated reference separate from hand-written docs
 
