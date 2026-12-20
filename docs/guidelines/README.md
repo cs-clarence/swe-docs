@@ -61,6 +61,7 @@ Links point one way: reviewing → authoring → planning → core. The usual or
 | GUI accessibility and translation | [accessibility-and-i18n](authoring/ui/accessibility-and-i18n.md) |
 | Any written document | [documentation](authoring/documentation/documentation.md) |
 | Choosing what kind of document to write | [choosing-a-type](authoring/documentation/choosing-a-type.md) |
+| Organizing and structuring user docs | [user-docs](authoring/documentation/user-docs.md) |
 | User docs: tutorials, guides, reference, explanation, README, release notes | [documentation](authoring/documentation/README.md) |
 | Developer docs kept with the code | [developer-docs](authoring/documentation/developer-docs.md) |
 | Recording a significant decision | [decision-records](core/decision-records.md) |

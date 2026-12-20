@@ -6,6 +6,7 @@ Writing documents for users and for developers. Part of [authoring](../README.md
 | --- | --- |
 | [documentation](documentation.md) | Rules for every document. |
 | [choosing-a-type](choosing-a-type.md) | Which type of document fits what the reader needs. |
+| [user-docs](user-docs.md) | Organizing and structuring documents for users. |
 | [tutorials](tutorials.md) | Teaching a newcomer by doing. |
 | [how-to-guides](how-to-guides.md) | Helping a reader finish a task. |
 | [reference](reference.md) | Describing facts for lookup. |
