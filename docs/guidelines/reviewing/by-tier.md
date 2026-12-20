@@ -72,5 +72,6 @@ Run every row in the matching [checks](checks) files whose tier is at or below t
 | [time-and-numbers](checks/time-and-numbers.md) | 0 | 4 | 2 |
 | [tutorials](checks/documentation/tutorials.md) | 5 | 0 | 0 |
 | [ui-behavior](checks/ui/ui-behavior.md) | 0 | 8 | 1 |
+| [user-docs](checks/documentation/user-docs.md) | 5 | 1 | 0 |
 | [when-to-ask](checks/core/when-to-ask.md) | 2 | 4 | 0 |
 | [write-the-plan](checks/planning/write-the-plan.md) | 0 | 7 | 0 |
