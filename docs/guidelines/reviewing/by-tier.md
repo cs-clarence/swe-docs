@@ -36,7 +36,7 @@ Run every row in the matching [checks](checks) files whose tier is at or below t
 | [design-docs](checks/planning/design-docs.md) | 0 | 4 | 1 |
 | [design](checks/structure/design.md) | 0 | 4 | 1 |
 | [developer-docs](checks/documentation/developer-docs.md) | 2 | 4 | 0 |
-| [documentation](checks/documentation/documentation.md) | 4 | 2 | 0 |
+| [documentation](checks/documentation/documentation.md) | 5 | 2 | 0 |
 | [error-handling](checks/error-handling.md) | 1 | 8 | 1 |
 | [explanation](checks/documentation/explanation.md) | 5 | 0 | 0 |
 | [flaky-tests](checks/testing/flaky-tests.md) | 2 | 5 | 1 |
