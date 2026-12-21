@@ -15,4 +15,4 @@ Writing documents for users and for developers. Part of [authoring](../README.md
 | [release-notes](release-notes.md) | Telling users what changed, deprecated, or broke. |
 | [developer-docs](developer-docs.md) | Documents for people changing the code, kept with the code. |
 
-User-facing types (tutorial, how-to guide, reference, explanation) follow the Diátaxis model. Developer-facing documents mostly live in the code; see [developer-docs](developer-docs.md).
+User-facing types (tutorial, how-to guide, reference, explanation) follow the [Diátaxis](https://diataxis.fr/) model. Developer-facing documents mostly live in the code; see [developer-docs](developer-docs.md).
