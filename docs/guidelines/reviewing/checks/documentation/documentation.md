@@ -5,6 +5,7 @@ Verifies [authoring/documentation](../../../authoring/documentation/documentatio
 | Check | Rule | Tier |
 | --- | --- | --- |
 | Does the document name its reader and purpose? | [write for a named reader](../../../authoring/documentation/documentation.md#write-for-a-named-reader) | Low |
+| Is the wording plain, active, and consistent in terminology? | [write in plain, unambiguous language](../../../authoring/documentation/documentation.md#write-in-plain-unambiguous-language) | Low |
 | Were docs updated with the behavior they describe? | [update docs in the same change as behavior](../../../authoring/documentation/documentation.md#update-docs-in-the-same-change-as-behavior) | Medium |
 | Is each fact described in one place? | [link instead of copying](../../../authoring/documentation/documentation.md#link-to-facts-instead-of-copying-them) | Low |
 | Do examples work as written? | [make examples runnable](../../../authoring/documentation/documentation.md#make-examples-runnable) | Medium |

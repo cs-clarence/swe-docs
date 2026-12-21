@@ -8,7 +8,7 @@ How to organize and structure documents for users of a product or library. For c
 
 ### Group user docs by document type
 
-Organize top-level user documentation by the reader's need — tutorials, how-to guides, reference, and explanation — rather than by internal code structure or feature history, so readers can navigate by what they want to do ([choosing-a-type](choosing-a-type.md#choose-the-type-by-what-the-reader-needs)).
+Organize top-level user documentation by the reader's need following [Diátaxis](https://diataxis.fr/) — tutorials, how-to guides, reference, and explanation — rather than by internal code structure or feature history, so readers can navigate by what they want to do ([choosing-a-type](choosing-a-type.md#choose-the-type-by-what-the-reader-needs)).
 
 ### Provide a clear entry point and navigation
 

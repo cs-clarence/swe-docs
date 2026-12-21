@@ -4,6 +4,7 @@ Record renamed or removed headings, and rules made stricter or looser. Consumers
 
 ## Unreleased
 
+- documentation: added "Write in plain, unambiguous language" to `authoring/documentation/documentation.md` (with check) referencing the Google Developer Documentation Style Guide, Microsoft Writing Style Guide, and ASD-STE100; linked Diátaxis docs in documentation guidelines. No headings changed.
 - documentation: added `user-docs` (organizing and structuring user-facing documentation), with checks. No headings changed.
 - performance: added "Change architecture only for a measured bottleneck", linked to architecture's extend-in-place and evolve-in-steps rules, with a check. No headings changed.
 - Added `authoring/change-description.md` with checks, including a design section for changes with wide blast radius. No headings changed.

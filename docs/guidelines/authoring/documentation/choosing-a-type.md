@@ -2,7 +2,7 @@
 
 ## Scope
 
-Which type of document to write. User-facing documents follow the Diátaxis model: four types, each serving one reader need. For developer-facing documents, see [developer-docs](developer-docs.md).
+Which type of document to write. User-facing documents follow the [Diátaxis](https://diataxis.fr/) model: four types, each serving one reader need. For developer-facing documents, see [developer-docs](developer-docs.md).
 
 ## Guidelines
 
